@@ -1,0 +1,1 @@
+As views são geradas no server.js; este arquivo é apenas placeholder.
